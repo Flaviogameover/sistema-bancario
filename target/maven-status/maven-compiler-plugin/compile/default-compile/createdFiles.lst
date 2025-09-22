@@ -1,0 +1,7 @@
+br\com\bancodigital\SaldoInsuficienteException.class
+br\com\bancodigital\Cliente.class
+br\com\bancodigital\ContaCorrente.class
+br\com\bancodigital\ContaPoupanca.class
+br\com\bancodigital\App.class
+br\com\bancodigital\Banco.class
+br\com\bancodigital\Conta.class
