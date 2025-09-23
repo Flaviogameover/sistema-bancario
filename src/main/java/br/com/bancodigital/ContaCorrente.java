@@ -1,9 +1,15 @@
 package br.com.bancodigital;
+
 public class ContaCorrente extends Conta {
-    private double taxa = 0.2f;
+    private double taxa = 0.02f;
 
     public ContaCorrente(Cliente cliente) {
         super(cliente);
+        super.accountType = "CC";
+    }
+
+    public ContaCorrente(Cliente cliente, double saldo) {
+        super(cliente, saldo);
         super.accountType = "CC";
     }
 

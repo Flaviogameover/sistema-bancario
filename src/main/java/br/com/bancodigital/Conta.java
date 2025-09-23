@@ -1,4 +1,5 @@
 package br.com.bancodigital;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -14,6 +15,13 @@ public abstract class Conta {
         this.cliente = cliente;
         this.agencia = (int) (Math.random() * 1000);
         this.numero = (int) (Math.random() * 10000);
+    }
+
+    public Conta(Cliente cliente, double saldo) {
+        this.cliente = cliente;
+        this.agencia = (int) (Math.random() * 1000);
+        this.numero = (int) (Math.random() * 10000);
+        this.saldo = saldo;
     }
 
     public Conta(int agencia, int numero, Cliente cliente) {

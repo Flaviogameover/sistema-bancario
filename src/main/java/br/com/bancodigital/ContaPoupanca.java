@@ -1,8 +1,14 @@
 package br.com.bancodigital;
+
 public class ContaPoupanca extends Conta {
 
     public ContaPoupanca(Cliente cliente) {
         super(cliente);
+        super.accountType = "CP";
+    }
+
+    public ContaPoupanca(Cliente cliente, double saldo) {
+        super(cliente, saldo);
         super.accountType = "CP";
     }
 
